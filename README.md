@@ -1,4 +1,4 @@
-# Commercial Vehicle Brand Survey — White Label
+# Commercial Vehicle Brand Survey
 
 > **Power BI** · Market Research & Surveys · Built for Research agencies
 
